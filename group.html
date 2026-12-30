@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Персональный сайт Тамерлана Бахова" name="description"/>
+  <title>
+   Группа — Тамерлан Бахов
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     ТБ
+    </span>
+    <span>
+     Тамерлан Бахов
+     <small>
+      Персональный сайт
+     </small>
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="Открыть меню" class="menu-toggle">
+    ☰
+   </button>
+   <nav class="main-nav">
+    <a href="index.html">
+     Главная
+    </a>
+    <a href="about.html">
+     Обо мне
+    </a>
+    <a href="friends.html">
+     Друзья
+    </a>
+    <a href="hobbies.html">
+     Увлечения
+    </a>
+    <a href="sps.html">
+     СПС
+    </a>
+    <a aria-current="page" href="group.html">
+     Группа
+    </a>
+    <a href="contacts.html">
+     Контакты
+    </a>
+    <a href="registration.html">
+     Регистрация
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="page-intro">
+    <p class="eyebrow">
+     УНИВЕРСИТЕТ
+    </p>
+    <h1>
+     Моя группа
+    </h1>
+    <p class="lead">
+     ПИЖ-б-о-26-1 · первый курс · направление «Программная инженерия».
+    </p>
+   </section>
+   <section class="section">
+    <button aria-expanded="true" class="button button-ghost" id="schedule-toggle" type="button">
+     Скрыть расписание
+    </button>
+    <div class="toolbar">
+     <label for="schedule-filter">
+      Фильтр по предмету
+     </label>
+     <input id="schedule-filter" placeholder="Например, программирование" type="search"/>
+    </div>
+    <div class="table-wrap">
+     <table class="data-table" id="schedule-table">
+      <caption>
+       Пример расписания занятий
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         День
+        </th>
+        <th scope="col">
+         Время
+        </th>
+        <th scope="col">
+         Предмет
+        </th>
+        <th scope="col">
+         Формат
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <th rowspan="2" scope="rowgroup">
+         Понедельник
+        </th>
+        <td>
+         13:20–14:50
+        </td>
+        <td>
+         Английский язык
+        </td>
+        <td>
+         Практическое занятие
+        </td>
+       </tr>
+       <tr>
+        <td>
+         15:00–16:30
+        </td>
+        <td>
+         Введение в frontend
+        </td>
+        <td>
+         Лабораторная работа
+        </td>
+       </tr>
+       <tr>
+        <th rowspan="2" scope="rowgroup">
+         Среда
+        </th>
+        <td>
+         15:00–16:30
+        </td>
+        <td>
+         Введение в программирование и алгоритмы
+        </td>
+        <td>
+         Лабораторная работа
+        </td>
+       </tr>
+       <tr>
+        <td>
+         16:50–18:20
+        </td>
+        <td>
+         История России
+        </td>
+        <td>
+         Практика
+        </td>
+       </tr>
+       <tr>
+        <th rowspan="2" scope="rowgroup">
+         Пятница
+        </th>
+        <td>
+         16:50–18:20
+        </td>
+        <td>
+         Введение в DevOps
+        </td>
+        <td>
+         Лекция
+        </td>
+       </tr>
+       <tr>
+        <td>
+         18:30–20:00
+        </td>
+        <td>
+         Введение в DevOps
+        </td>
+        <td>
+         Лекция
+        </td>
+       </tr>
+      </tbody>
+      <tfoot>
+       <tr>
+        <td colspan="3">
+         Всего занятий в примере
+        </td>
+        <td>
+         6
+        </td>
+       </tr>
+      </tfoot>
+     </table>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div>
+    <strong>
+     Тамерлан Бахов
+    </strong>
+    <p>
+     Персональный учебный сайт · 2026
+    </p>
+   </div>
+   <div>
+    <a href="mailto:tamikbakhov07@gmail.com">
+     Email
+    </a>
+    <a href="https://github.com/tamik779" rel="noopener" target="_blank">
+     GitHub
+    </a>
+   </div>
+   <div class="footer-tools">
+    <button aria-pressed="false" class="button button-ghost theme-toggle" id="theme-toggle" type="button">
+     Тёмная тема
+    </button>
+    <span aria-live="off" class="site-clock" id="site-clock">
+     --:--:--
+    </span>
+   </div>
+  </footer>
+  <script src="js/script.js">
+  </script>
+ </body>
+</html>

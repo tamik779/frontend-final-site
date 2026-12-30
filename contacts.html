@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Персональный сайт Тамерлана Бахова" name="description"/>
+  <title>
+   Контакты — Тамерлан Бахов
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     ТБ
+    </span>
+    <span>
+     Тамерлан Бахов
+     <small>
+      Персональный сайт
+     </small>
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="Открыть меню" class="menu-toggle">
+    ☰
+   </button>
+   <nav class="main-nav">
+    <a href="index.html">
+     Главная
+    </a>
+    <a href="about.html">
+     Обо мне
+    </a>
+    <a href="friends.html">
+     Друзья
+    </a>
+    <a href="hobbies.html">
+     Увлечения
+    </a>
+    <a href="sps.html">
+     СПС
+    </a>
+    <a href="group.html">
+     Группа
+    </a>
+    <a aria-current="page" href="contacts.html">
+     Контакты
+    </a>
+    <a href="registration.html">
+     Регистрация
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="page-intro">
+    <p class="eyebrow">
+     ОБРАТНАЯ СВЯЗЬ
+    </p>
+    <h1>
+     Контакты
+    </h1>
+    <p class="lead">
+     Связаться со мной можно по электронной почте или через форму ниже.
+    </p>
+   </section>
+   <section class="section contact-grid">
+    <div class="card" data-reveal="">
+     <p class="eyebrow">
+      ЭЛЕКТРОННАЯ ПОЧТА
+     </p>
+     <h2>
+      Написать мне
+     </h2>
+     <a class="contact-link" href="mailto:tamikbakhov07@gmail.com">
+      tamikbakhov07@gmail.com
+     </a>
+     <p class="muted top-gap">
+      GitHub:
+      <a href="https://github.com/tamik779" rel="noopener" target="_blank">
+       github.com/tamik779
+      </a>
+     </p>
+    </div>
+    <form action="#" class="card form-stack demo-form" data-reveal="" method="POST" novalidate="">
+     <h2>
+      Форма обратной связи
+     </h2>
+     <fieldset>
+      <legend>
+       Ваши данные
+      </legend>
+      <label for="contact-name">
+       Имя
+      </label>
+      <input id="contact-name" maxlength="60" minlength="2" name="name" placeholder="Как к вам обращаться" required="" type="text"/>
+      <small aria-live="polite" class="field-error" id="contact-name-error">
+      </small>
+      <label for="contact-email">
+       Email
+      </label>
+      <input id="contact-email" name="email" placeholder="name@example.com" required="" type="email"/>
+      <small aria-live="polite" class="field-error" id="contact-email-error">
+      </small>
+     </fieldset>
+     <fieldset>
+      <legend>
+       Сообщение
+      </legend>
+      <label for="contact-subject">
+       Тема
+      </label>
+      <input id="contact-subject" maxlength="100" name="subject" required="" type="text"/>
+      <small aria-live="polite" class="field-error" id="contact-subject-error">
+      </small>
+      <label for="contact-message">
+       Текст сообщения
+      </label>
+      <textarea id="contact-message" maxlength="1000" minlength="10" name="message" placeholder="Введите сообщение..." required="" rows="5"></textarea>
+      <small aria-live="polite" class="field-error" id="contact-message-error">
+      </small>
+      <label class="check">
+       <input name="consent" required="" type="checkbox"/>
+       Я согласен(на) на обработку введённых данных
+      </label>
+     </fieldset>
+     <button class="button" type="submit">
+      Отправить сообщение
+     </button>
+     <p aria-live="polite" class="form-status">
+     </p>
+    </form>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div>
+    <strong>
+     Тамерлан Бахов
+    </strong>
+    <p>
+     Персональный учебный сайт · 2026
+    </p>
+   </div>
+   <div>
+    <a href="mailto:tamikbakhov07@gmail.com">
+     Email
+    </a>
+    <a href="https://github.com/tamik779" rel="noopener" target="_blank">
+     GitHub
+    </a>
+   </div>
+   <div class="footer-tools">
+    <button aria-pressed="false" class="button button-ghost theme-toggle" id="theme-toggle" type="button">
+     Тёмная тема
+    </button>
+    <span aria-live="off" class="site-clock" id="site-clock">
+     --:--:--
+    </span>
+   </div>
+  </footer>
+  <script src="js/script.js">
+  </script>
+ </body>
+</html>

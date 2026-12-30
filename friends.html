@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Персональный сайт Тамерлана Бахова" name="description"/>
+  <title>
+   Друзья — Тамерлан Бахов
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     ТБ
+    </span>
+    <span>
+     Тамерлан Бахов
+     <small>
+      Персональный сайт
+     </small>
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="Открыть меню" class="menu-toggle">
+    ☰
+   </button>
+   <nav class="main-nav">
+    <a href="index.html">
+     Главная
+    </a>
+    <a href="about.html">
+     Обо мне
+    </a>
+    <a aria-current="page" href="friends.html">
+     Друзья
+    </a>
+    <a href="hobbies.html">
+     Увлечения
+    </a>
+    <a href="sps.html">
+     СПС
+    </a>
+    <a href="group.html">
+     Группа
+    </a>
+    <a href="contacts.html">
+     Контакты
+    </a>
+    <a href="registration.html">
+     Регистрация
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="page-intro">
+    <p class="eyebrow">
+     МОЁ ОКРУЖЕНИЕ
+    </p>
+    <h1>
+     Друзья
+    </h1>
+    <p class="lead">
+     Небольшая страница для списка друзей. Имена можно вписать самостоятельно.
+    </p>
+   </section>
+   <section class="section">
+    <div class="toolbar friend-tools">
+     <label for="friend-name">
+      Добавить друга
+     </label>
+     <input id="friend-name" maxlength="60" minlength="2" placeholder="Имя друга" type="text"/>
+     <button class="button" id="add-friend" type="button">
+      Добавить
+     </button>
+     <span aria-live="polite" class="form-status" id="friend-status">
+     </span>
+    </div>
+    <div class="table-wrap">
+     <table class="data-table">
+      <caption>
+       Список друзей
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         №
+        </th>
+        <th scope="col">
+         Имя
+        </th>
+        <th scope="col">
+         Краткая заметка
+        </th>
+       </tr>
+      </thead>
+      <tbody id="friends-list">
+       <tr>
+        <th scope="row">
+         1
+        </th>
+        <td>
+         Имя друга 1
+        </td>
+        <td>
+         Друг
+        </td>
+       </tr>
+       <tr>
+        <th scope="row">
+         2
+        </th>
+        <td>
+         Имя друга 2
+        </td>
+        <td>
+         Друг
+        </td>
+       </tr>
+       <tr>
+        <th scope="row">
+         3
+        </th>
+        <td>
+         Имя друга 3
+        </td>
+        <td>
+         Друг
+        </td>
+       </tr>
+       <tr>
+        <th scope="row">
+         4
+        </th>
+        <td>
+         Имя друга 4
+        </td>
+        <td>
+         Друг
+        </td>
+       </tr>
+       <tr>
+        <th scope="row">
+         5
+        </th>
+        <td>
+         Имя друга 5
+        </td>
+        <td>
+         Друг
+        </td>
+       </tr>
+       <tr>
+        <th scope="row">
+         6
+        </th>
+        <td>
+         Имя друга 6
+        </td>
+        <td>
+         Друг
+        </td>
+       </tr>
+      </tbody>
+      <tfoot>
+       <tr>
+        <td colspan="2">
+         Всего записей
+        </td>
+        <td>
+         6
+        </td>
+       </tr>
+      </tfoot>
+     </table>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div>
+    <strong>
+     Тамерлан Бахов
+    </strong>
+    <p>
+     Персональный учебный сайт · 2026
+    </p>
+   </div>
+   <div>
+    <a href="mailto:tamikbakhov07@gmail.com">
+     Email
+    </a>
+    <a href="https://github.com/tamik779" rel="noopener" target="_blank">
+     GitHub
+    </a>
+   </div>
+   <div class="footer-tools">
+    <button aria-pressed="false" class="button button-ghost theme-toggle" id="theme-toggle" type="button">
+     Тёмная тема
+    </button>
+    <span aria-live="off" class="site-clock" id="site-clock">
+     --:--:--
+    </span>
+   </div>
+  </footer>
+  <script src="js/script.js">
+  </script>
+ </body>
+</html>

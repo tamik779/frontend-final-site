@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Персональный сайт Тамерлана Бахова" name="description"/>
+  <title>
+   Увлечения — Тамерлан Бахов
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     ТБ
+    </span>
+    <span>
+     Тамерлан Бахов
+     <small>
+      Персональный сайт
+     </small>
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="Открыть меню" class="menu-toggle">
+    ☰
+   </button>
+   <nav class="main-nav">
+    <a href="index.html">
+     Главная
+    </a>
+    <a href="about.html">
+     Обо мне
+    </a>
+    <a href="friends.html">
+     Друзья
+    </a>
+    <a aria-current="page" href="hobbies.html">
+     Увлечения
+    </a>
+    <a href="sps.html">
+     СПС
+    </a>
+    <a href="group.html">
+     Группа
+    </a>
+    <a href="contacts.html">
+     Контакты
+    </a>
+    <a href="registration.html">
+     Регистрация
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="page-intro">
+    <p class="eyebrow">
+     ВНЕ УЧЁБЫ
+    </p>
+    <h1>
+     Увлечения
+    </h1>
+    <p class="lead">
+     То, чем мне нравится заниматься и что помогает переключиться.
+    </p>
+   </section>
+   <section class="section">
+    <div class="cards two">
+     <article class="card" data-reveal="">
+      <span class="card-icon">
+       01
+      </span>
+      <h2>
+       Сериалы
+      </h2>
+      <p>
+       Люблю смотреть сериалы, следить за развитием сюжета и знакомиться с разными историями и персонажами.
+      </p>
+     </article>
+     <article class="card" data-reveal="">
+      <span class="card-icon">
+       02
+      </span>
+      <h2>
+       Спортивные мероприятия
+      </h2>
+      <p>
+       Интересуюсь спортивными событиями и соревнованиями, наблюдаю за ходом матчей и выступлениями спортсменов.
+      </p>
+     </article>
+     <article class="card" data-reveal="">
+      <span class="card-icon">
+       03
+      </span>
+      <h2>
+       Прогулки
+      </h2>
+      <p>
+       Прогулки помогают отдохнуть от учёбы, сменить обстановку и провести время вне дома.
+      </p>
+     </article>
+    </div>
+    <section aria-labelledby="gallery-title" class="card hobby-gallery">
+     <div class="section-heading">
+      <p class="eyebrow">
+       ГАЛЕРЕЯ
+      </p>
+      <h2 id="gallery-title">
+       Мои интересы в фотографиях
+      </h2>
+     </div>
+     <img alt="Иллюстрация к увлечению просмотром сериалов" class="gallery-main" id="gallery-main" src="assets/gallery-series.svg"/>
+     <div aria-label="Выбор изображения" class="gallery-thumbs" role="group">
+      <button class="gallery-thumb is-active" data-alt="Иллюстрация к увлечению просмотром сериалов" data-image="assets/gallery-series.svg" type="button">
+       <img alt="Сериалы" src="assets/gallery-series.svg"/>
+      </button>
+      <button class="gallery-thumb" data-alt="Иллюстрация к спортивным мероприятиям" data-image="assets/gallery-sport.svg" type="button">
+       <img alt="Спорт" src="assets/gallery-sport.svg"/>
+      </button>
+      <button class="gallery-thumb" data-alt="Иллюстрация к прогулкам" data-image="assets/gallery-walk.svg" type="button">
+       <img alt="Прогулки" src="assets/gallery-walk.svg"/>
+      </button>
+     </div>
+    </section>
+    <div class="interactive-grid">
+     <section aria-labelledby="todo-title" class="card todo-card">
+      <p class="eyebrow">
+       ПЛАНЫ
+      </p>
+      <h2 id="todo-title">
+       Список задач
+      </h2>
+      <form class="inline-form" id="todo-form">
+       <label class="sr-only" for="todo-input">
+        Новая задача
+       </label>
+       <input id="todo-input" maxlength="120" placeholder="Добавить задачу" required="" type="text"/>
+       <button class="button" type="submit">
+        Добавить
+       </button>
+      </form>
+      <ul class="todo-list" id="todo-list">
+      </ul>
+     </section>
+     <section aria-labelledby="map-title" class="card map-card">
+      <p class="eyebrow">
+       ИНТЕРАКТИВНОСТЬ
+      </p>
+      <h2 id="map-title">
+       Карта с меткой
+      </h2>
+      <p class="muted">
+       Нажмите на схему, чтобы поставить или переместить метку. Координаты указаны относительно области.
+      </p>
+      <div aria-label="Интерактивная условная карта" class="interactive-map" id="interactive-map" role="application">
+       <span class="map-marker" hidden="" id="map-marker">
+       </span>
+      </div>
+      <p aria-live="polite" class="form-status" id="map-coordinates">
+       Метка не установлена.
+      </p>
+     </section>
+    </div>
+    <div class="table-wrap top-gap">
+     <table class="data-table">
+      <caption>
+       Мои увлечения
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         Название
+        </th>
+        <th scope="col">
+         Описание
+        </th>
+        <th scope="col">
+         Оценка
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td>
+         Просмотр сериалов
+        </td>
+        <td>
+         Знакомство с новыми историями и жанрами
+        </td>
+        <td>
+         10/10
+        </td>
+       </tr>
+       <tr>
+        <td>
+         Спортивные мероприятия
+        </td>
+        <td>
+         Просмотр соревнований и матчей
+        </td>
+        <td>
+         9/10
+        </td>
+       </tr>
+       <tr>
+        <td>
+         Прогулки
+        </td>
+        <td>
+         Отдых и время на свежем воздухе
+        </td>
+        <td>
+         9/10
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div>
+    <strong>
+     Тамерлан Бахов
+    </strong>
+    <p>
+     Персональный учебный сайт · 2026
+    </p>
+   </div>
+   <div>
+    <a href="mailto:tamikbakhov07@gmail.com">
+     Email
+    </a>
+    <a href="https://github.com/tamik779" rel="noopener" target="_blank">
+     GitHub
+    </a>
+   </div>
+   <div class="footer-tools">
+    <button aria-pressed="false" class="button button-ghost theme-toggle" id="theme-toggle" type="button">
+     Тёмная тема
+    </button>
+    <span aria-live="off" class="site-clock" id="site-clock">
+     --:--:--
+    </span>
+   </div>
+  </footer>
+  <script src="js/script.js">
+  </script>
+ </body>
+</html>

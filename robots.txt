@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Замените USERNAME и REPOSITORY на реальные данные GitHub-репозитория.
+Sitemap: https://USERNAME.github.io/REPOSITORY/sitemap.xml

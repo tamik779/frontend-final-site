@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Архитектура сложной программной системы и демонстрация телеметрии" name="description"/>
+  <title>
+   СПС — Тамерлан Бахов
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     ТБ
+    </span>
+    <span>
+     Тамерлан Бахов
+     <small>
+      Персональный сайт
+     </small>
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="Открыть меню" class="menu-toggle">
+    ☰
+   </button>
+   <nav class="main-nav">
+    <a href="index.html">
+     Главная
+    </a>
+    <a href="about.html">
+     Обо мне
+    </a>
+    <a href="friends.html">
+     Друзья
+    </a>
+    <a href="hobbies.html">
+     Увлечения
+    </a>
+    <a href="group.html">
+     Группа
+    </a>
+    <a aria-current="page" href="sps.html">
+     СПС
+    </a>
+    <a href="contacts.html">
+     Контакты
+    </a>
+    <a href="registration.html">
+     Регистрация
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="section">
+    <div class="sps-hero">
+     <p class="eyebrow">
+      ИНЖЕНЕРИЯ СЛОЖНЫХ ПРОГРАММНЫХ СИСТЕМ
+     </p>
+     <h1>
+      Архитектура системы мониторинга
+     </h1>
+     <p>
+      Демонстрационная модель взаимодействия пользовательского интерфейса, прикладной логики, слоя данных и инфраструктуры. Градиенты и анимация показывают структуру и условное движение телеметрии.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="section-heading">
+     <p class="eyebrow">
+      АРХИТЕКТУРНАЯ СХЕМА
+     </p>
+     <h2>
+      Компоненты системы
+     </h2>
+     <p class="muted">
+      Карточки подсвечиваются при наведении; движущаяся градиентная линия условно обозначает поток данных.
+     </p>
+    </div>
+    <div class="sps-controls card">
+     <div class="toolbar">
+      <span class="control-label">
+       Уровень архитектуры
+      </span>
+      <div aria-label="Уровень архитектуры" class="level-buttons" role="group">
+       <button class="button button-ghost sps-level" data-level="context" type="button">
+        Контекст
+       </button>
+       <button class="button button-ghost sps-level" data-level="containers" type="button">
+        Контейнеры
+       </button>
+       <button class="button sps-level is-active" data-level="components" type="button">
+        Компоненты
+       </button>
+      </div>
+     </div>
+     <div class="toolbar">
+      <label for="sps-filter">
+       Фильтр компонентов
+      </label>
+      <select id="sps-filter">
+       <option value="all">
+        Все компоненты
+       </option>
+       <option value="interface">
+        Интерфейс
+       </option>
+       <option value="service">
+        Сервис
+       </option>
+       <option value="database">
+        Хранилище данных
+       </option>
+       <option value="infrastructure">
+        Инфраструктура
+       </option>
+      </select>
+     </div>
+     <p aria-live="polite" class="muted" id="sps-description">
+      Показаны компоненты системы и их связи.
+     </p>
+     <p aria-live="polite" class="form-status" id="sps-relations">
+      Связи: интерфейс → прикладная логика → данные → инфраструктура.
+     </p>
+    </div>
+    <div class="architecture">
+     <article class="arch-layer" data-level="components" data-reveal="" data-tech="HTML CSS JavaScript" data-type="interface">
+      <span class="layer-tag">
+       LAYER 01
+      </span>
+      <h3>
+       Уровень представления
+      </h3>
+      <p>
+       Веб-интерфейс, панели мониторинга, визуализация показателей и пользовательские действия.
+      </p>
+     </article>
+     <article class="arch-layer" data-level="components" data-reveal="" data-tech="JavaScript Node.js" data-type="service">
+      <span class="layer-tag">
+       LAYER 02
+      </span>
+      <h3>
+       Прикладная логика
+      </h3>
+      <p>
+       Обработка запросов, бизнес-правила, проверка пороговых значений и маршрутизация событий.
+      </p>
+     </article>
+     <article class="arch-layer" data-level="components" data-reveal="" data-tech="localStorage JSON" data-type="database">
+      <span class="layer-tag">
+       LAYER 03
+      </span>
+      <h3>
+       Уровень данных
+      </h3>
+      <p>
+       Хранение телеметрии, журналов событий, конфигураций и результатов измерений.
+      </p>
+     </article>
+     <article class="arch-layer" data-level="components" data-reveal="" data-tech="Browser client" data-type="infrastructure">
+      <span class="layer-tag">
+       LAYER 04
+      </span>
+      <h3>
+       Инфраструктура
+      </h3>
+      <p>
+       Серверы, сетевые соединения, вычислительные ресурсы и внешние устройства.
+      </p>
+     </article>
+    </div>
+    <div aria-label="Анимированный поток данных" class="data-link">
+    </div>
+   </section>
+   <section class="section">
+    <div class="section-heading">
+     <p class="eyebrow">
+      МОНИТОРИНГ
+     </p>
+     <h2>
+      Телеметрия и состояния
+     </h2>
+     <p class="muted">
+      Показатели приведены как демонстрационные значения, а не реальные данные оборудования.
+     </p>
+    </div>
+    <div class="telemetry">
+     <article class="metric" data-reveal="">
+      <small>
+       <span class="status-dot">
+       </span>
+       Процессор
+      </small>
+      <strong>
+       42
+       <span class="unit">
+        %
+       </span>
+      </strong>
+      <div class="muted">
+       Нагрузка в норме
+      </div>
+     </article>
+     <article class="metric" data-reveal="">
+      <small>
+       <span class="status-dot status-warning">
+       </span>
+       Память
+      </small>
+      <strong>
+       78
+       <span class="unit">
+        %
+       </span>
+      </strong>
+      <div class="muted">
+       Предупреждение
+      </div>
+     </article>
+     <article class="metric" data-reveal="">
+      <small>
+       <span class="status-dot status-alarm">
+       </span>
+       Сетевой узел
+      </small>
+      <strong>
+       92
+       <span class="unit">
+        мс
+       </span>
+      </strong>
+      <div class="muted">
+       Условная тревога
+      </div>
+     </article>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div>
+    <strong>
+     Тамерлан Бахов
+    </strong>
+    <p>
+     Персональный учебный сайт · 2026
+    </p>
+   </div>
+   <div>
+    <a href="mailto:tamikbakhov07@gmail.com">
+     Email
+    </a>
+    <a href="https://github.com/tamik779" rel="noopener" target="_blank">
+     GitHub
+    </a>
+   </div>
+   <div class="footer-tools">
+    <button aria-pressed="false" class="button button-ghost theme-toggle" id="theme-toggle" type="button">
+     Тёмная тема
+    </button>
+    <span aria-live="off" class="site-clock" id="site-clock">
+     --:--:--
+    </span>
+   </div>
+  </footer>
+  <script src="js/script.js">
+  </script>
+ </body>
+</html>
